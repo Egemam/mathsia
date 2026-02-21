@@ -1,0 +1,8 @@
+{
+  "Header": {
+    "typ": "MGCCUBE",
+    "csize": 10,
+    "ksize": 5
+  },
+  "Payload": "asdasd"
+}
